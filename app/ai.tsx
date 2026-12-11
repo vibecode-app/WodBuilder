@@ -26,7 +26,8 @@ Rules:
 - Only use these exercise names: Bicep Curl, Bicycle Crunch, Burpees, Calf Raise, Chin-Up, Crunch, Decline Push-Up, Diamond Push-Up, Dumbbell Row, Jump Squat, Lunge, Military Push-Up, Mountain Climbers, Plank, Pull-Up, Reverse Grip Chin-Up, Shoulder Press, Side Plank, Squat, Standard Push-Up, Tricep Extension, Wide Grip Pull-Up, Wide Push-Up, Concept2 Row, Kettlebell Goblet Squat, Dumbbell Floor Press, Box Step-Up, Barbell Deadlift, Two-Hand Kettlebell Swing, Dumbbell Push Press, Farmer Carry, Plank Shoulder Taps, Single Unders, Double Unders, Box Jump, Broad Jump, Run, Handstand Push-Up, Handstand Box Push-Up, Barbell Bench Press
 - Make it a 30-minute full-body HIIT: 2 rounds, 45 seconds work / 30 seconds rest per exercise, 120 seconds rest between rounds
 - Include target reps and target weight in pounds where it makes sense
-- Reply with only the CSV, no explanations`;
+- Return the CSV inside one csv code block and nothing else — no explanations, no text outside the code block
+- Put every line on its own line: each of the 3 # lines, the header line, and one line per exercise. Never put the whole CSV on one line or run lines together — the app reads the CSV line by line and a single-line CSV will not import`;
 
 export default function BuildWithAI() {
   const [csv, setCsv] = useState('');
